@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "nBriB6WMaMk=",
+  "success": true,
+  "projectFilePath": "C:\\BallastLane\\TaskManager\\TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Cassiano Lamarc\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Cassiano Lamarc\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Cassiano Lamarc\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Cassiano Lamarc\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "C:\\Users\\Cassiano Lamarc\\.nuget\\packages\\npgsql\\8.0.3\\npgsql.8.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

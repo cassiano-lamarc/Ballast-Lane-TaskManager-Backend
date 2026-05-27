@@ -1,0 +1,6 @@
+﻿namespace TaskManager.Infrastructure.Repositories
+{
+    internal class TaskRepository
+    {
+    }
+}

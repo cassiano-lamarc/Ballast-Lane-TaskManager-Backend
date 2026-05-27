@@ -1,0 +1,11 @@
+C:\BallastLane\TaskManager\TaskManager.Domain\bin\Debug\net8.0\TaskManager.Domain.deps.json
+C:\BallastLane\TaskManager\TaskManager.Domain\bin\Debug\net8.0\TaskManager.Domain.dll
+C:\BallastLane\TaskManager\TaskManager.Domain\bin\Debug\net8.0\TaskManager.Domain.pdb
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.AssemblyInfoInputs.cache
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.AssemblyInfo.cs
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.csproj.CoreCompileInputs.cache
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.dll
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\refint\TaskManager.Domain.dll
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.pdb
+C:\BallastLane\TaskManager\TaskManager.Domain\obj\Debug\net8.0\ref\TaskManager.Domain.dll

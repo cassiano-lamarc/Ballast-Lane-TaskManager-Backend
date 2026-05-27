@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/docs/ai-context/">
+    <File Path="arch-guideline.prd.md" />
+  </Folder>
+  <Folder Name="/docs/database/" />
+  <Folder Name="/docs/database/init/">
+    <File Path="000create-user-table.sql" />
+    <File Path="001-seed.sql" />
+    <File Path="002create-task-table.sql" />
+  </Folder>
+  <Folder Name="/docs/docker/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="TaskManager.Application/TaskManager.Application.csproj" />
+    <Project Path="TaskManager.Domain/TaskManager.Domain.csproj" />
+    <Project Path="TaskManager.Infrastructure/TaskManager.Infrastructure.csproj" />
+    <Project Path="TaskManager/TaskManager.Api.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="TaskManager.UnitTests/TaskManager.UnitTests.csproj" />
+  </Folder>
+</Solution>

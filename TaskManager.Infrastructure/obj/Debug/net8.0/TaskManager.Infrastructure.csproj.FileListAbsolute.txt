@@ -1,0 +1,15 @@
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\bin\Debug\net8.0\TaskManager.Infrastructure.deps.json
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\bin\Debug\net8.0\TaskManager.Infrastructure.dll
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\bin\Debug\net8.0\TaskManager.Infrastructure.pdb
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\bin\Debug\net8.0\TaskManager.Domain.dll
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\bin\Debug\net8.0\TaskManager.Domain.pdb
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.csproj.AssemblyReference.cache
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.AssemblyInfoInputs.cache
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.AssemblyInfo.cs
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskMana.DD0CDC6B.Up2Date
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.dll
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\refint\TaskManager.Infrastructure.dll
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\TaskManager.Infrastructure.pdb
+C:\BallastLane\TaskManager\TaskManager.Infrastructure\obj\Debug\net8.0\ref\TaskManager.Infrastructure.dll
